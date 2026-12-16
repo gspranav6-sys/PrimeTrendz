@@ -22,9 +22,13 @@
       "mono": "AW",
       "cat": "Accessories",
       "name": "Analog Wrist Watch",
-      "price": 499,
-      "mrp": 1199,
-      "soldOut": false
+      "price": 1000,
+      "mrp": 2000,
+      "soldOut": false,
+      "imgs": [
+        "photos/mxq8khogang8.jpg"
+      ],
+      "img": "photos/mxq8khogang8.jpg"
     },
     {
       "id": "serum",
