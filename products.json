@@ -7,7 +7,7 @@
       "name": "Men's Graphic Baggy Track Pants.",
       "price": 549,
       "mrp": 999,
-      "soldOut": true,
+      "soldOut": false,
       "imgs": [
         "photos/mxq0bfbhe1ty.jpg",
         "photos/mxq0bherc5vf.jpg",
