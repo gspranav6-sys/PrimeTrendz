@@ -63,12 +63,16 @@
       },
       "specs": [
         {
-          "k": "\"Name",
-          "v": "Pretty Ravishing Women Winter Were Hoodi\""
+          "k": "\"Pattern",
+          "v": "Solid\""
         },
         {
-          "k": "\"Price",
-          "v": "499\""
+          "k": "\"Sleeve Length Long Sleeves",
+          "v": "SurfaceStyling\""
+        },
+        {
+          "k": "\"Cut Out",
+          "v": "Net Quantity (N)\""
         }
       ]
     },
