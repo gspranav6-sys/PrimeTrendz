@@ -1,6 +1,107 @@
 {
   "products": [
     {
+      "id": "pretty-ravishing-women-w-mxuwnxjk",
+      "mono": "PR",
+      "cat": "Fashion",
+      "name": "Pretty Ravishing Women Winter Were Hoodi",
+      "price": 499,
+      "mrp": 699,
+      "soldOut": false,
+      "imgs": [
+        "photos/mxuwnk0x5yel.jpg",
+        "photos/mxuwnlzu6elq.jpg",
+        "photos/mxuwnndln5fp.jpg",
+        "photos/mxuwnou1glln.jpg"
+      ],
+      "img": "photos/mxuwnk0x5yel.jpg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L"
+      ],
+      "sizePrices": {
+        "XS": 380,
+        "S": 420,
+        "M": 460,
+        "L": 499
+      },
+      "sizeChart": {
+        "unit": "inch",
+        "cols": [
+          "Shoulder Size",
+          "Hip Size",
+          "Length Size",
+          "Waist Size",
+          "Bust Size"
+        ],
+        "rows": {
+          "XS": [
+            14,
+            36,
+            18,
+            28,
+            34
+          ],
+          "S": [
+            15,
+            38,
+            19,
+            30,
+            36
+          ],
+          "M": [
+            16,
+            40,
+            20,
+            32,
+            38
+          ],
+          "L": [
+            17,
+            42,
+            21,
+            34,
+            40
+          ]
+        }
+      },
+      "specs": [
+        {
+          "k": "\"Name",
+          "v": "Pretty Ravishing Women Winter Were Hoodi\""
+        },
+        {
+          "k": "\"Price",
+          "v": "499\""
+        }
+      ],
+      "colors": [
+        {
+          "n": "Colour 1",
+          "img": "photos/mxuwnq92otcd.jpg"
+        },
+        {
+          "n": "Colour 2",
+          "img": "photos/mxuwns0oiqhf.jpg"
+        },
+        {
+          "n": "Colour 3",
+          "img": "photos/mxuwnt70x325.jpg"
+        },
+        {
+          "n": "Colour 4",
+          "img": "photos/mxuwnunkts17.jpg"
+        },
+        {
+          "n": "Colour 5",
+          "img": "photos/mxuwnw7ydlvu.jpg"
+        }
+      ],
+      "colorName": "Pink"
+    },
+    {
       "id": "men-s-graphic-baggy-trac-mxq0bnqt",
       "mono": "MG",
       "cat": "Fashion",
