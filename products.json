@@ -73,25 +73,6 @@
       ]
     },
     {
-      "id": "men-s-graphic-baggy-trac-mxq0bnqt",
-      "mono": "MG",
-      "cat": "Fashion",
-      "name": "Men's Graphic Baggy Track Pants.",
-      "price": 549,
-      "mrp": 999,
-      "soldOut": true,
-      "imgs": [
-        "photos/mxq0bfbhe1ty.jpg",
-        "photos/mxq0bherc5vf.jpg",
-        "photos/mxq0bj1gtu9o.jpg",
-        "photos/mxq0bkty23ow.jpg",
-        "photos/mxq0bmatzj2a.jpg"
-      ],
-      "img": "photos/mxq0bfbhe1ty.jpg",
-      "tryon": "photos/mxsp8imw7u5p.png",
-      "tryonKind": "top"
-    },
-    {
       "id": "serum",
       "mono": "VC",
       "cat": "Beauty",
