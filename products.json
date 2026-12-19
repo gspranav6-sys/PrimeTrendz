@@ -21,12 +21,6 @@
         "M",
         "L"
       ],
-      "sizePrices": {
-        "XS": 380,
-        "S": 420,
-        "M": 460,
-        "L": 499
-      },
       "sizeChart": {
         "unit": "inch",
         "cols": [
@@ -76,30 +70,7 @@
           "k": "\"Price",
           "v": "499\""
         }
-      ],
-      "colors": [
-        {
-          "n": "Colour 1",
-          "img": "photos/mxuwnq92otcd.jpg"
-        },
-        {
-          "n": "Colour 2",
-          "img": "photos/mxuwns0oiqhf.jpg"
-        },
-        {
-          "n": "Colour 3",
-          "img": "photos/mxuwnt70x325.jpg"
-        },
-        {
-          "n": "Colour 4",
-          "img": "photos/mxuwnunkts17.jpg"
-        },
-        {
-          "n": "Colour 5",
-          "img": "photos/mxuwnw7ydlvu.jpg"
-        }
-      ],
-      "colorName": "Pink"
+      ]
     },
     {
       "id": "men-s-graphic-baggy-trac-mxq0bnqt",
