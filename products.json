@@ -104,15 +104,6 @@
       "soldOut": false
     },
     {
-      "id": "lunch",
-      "mono": "SS",
-      "cat": "Home & Kitchen",
-      "name": "Stainless Steel Lunch Box",
-      "price": 349,
-      "mrp": 699,
-      "soldOut": false
-    },
-    {
       "id": "cook",
       "mono": "NC",
       "cat": "Home & Kitchen",
