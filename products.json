@@ -96,12 +96,37 @@
     },
     {
       "id": "serum",
-      "mono": "VC",
+      "mono": "US",
       "cat": "Beauty",
-      "name": "Vitamin C Face Serum, 30 ml",
-      "price": 299,
+      "name": "Unique stainless steel Gua sha",
+      "price": 249,
       "mrp": 599,
-      "soldOut": false
+      "soldOut": false,
+      "imgs": [
+        "photos/mxvazgiezmor.jpg",
+        "photos/mxvazi09c74j.jpg",
+        "photos/mxvazjj364at.jpg"
+      ],
+      "img": "photos/mxvazgiezmor.jpg",
+      "desc": "Material\n\nMetal\n\nNet Quantity (N)\n\nProduct Type Face Massagers\n\nType Manual",
+      "specs": [
+        {
+          "k": "\"Material",
+          "v": "Metal\""
+        },
+        {
+          "k": "\"Net Quantity (N)",
+          "v": "1\""
+        },
+        {
+          "k": "\"Product Type",
+          "v": "Face Massagers\""
+        },
+        {
+          "k": "\"Type",
+          "v": "Manual\""
+        }
+      ]
     },
     {
       "id": "cook",
