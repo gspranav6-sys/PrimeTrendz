@@ -387,12 +387,112 @@
     },
     {
       "id": "kurti",
-      "mono": "PC",
+      "mono": "PK",
       "cat": "Fashion",
-      "name": "Printed Cotton Kurti Set",
-      "price": 599,
-      "mrp": 1299,
-      "soldOut": false
+      "name": "Printed Kurti Set",
+      "price": 499,
+      "mrp": 999,
+      "soldOut": false,
+      "imgs": [
+        "photos/mxw33hmj69lt.jpg",
+        "photos/mxw33k2n2pn8.jpg",
+        "photos/mxw33mlj9tzm.jpg",
+        "photos/mxw33ovt03dp.jpg"
+      ],
+      "img": "photos/mxw33hmj69lt.jpg",
+      "sizes": [
+        "XS",
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "more": [
+        {
+          "k": "Bottomwear Fabric",
+          "v": "Khadi Cotton"
+        },
+        {
+          "k": "Kurta Color",
+          "v": "Green"
+        },
+        {
+          "k": "Bottomwear Color",
+          "v": "White"
+        },
+        {
+          "k": "Set Type",
+          "v": "Kurta With Bottomwear"
+        },
+        {
+          "k": "Dupatta Fabric",
+          "v": "Khadi Cotton"
+        },
+        {
+          "k": "Stitch Type",
+          "v": "Stitched"
+        },
+        {
+          "k": "Length",
+          "v": "Knee length"
+        },
+        {
+          "k": "Neck",
+          "v": "Paan"
+        },
+        {
+          "k": "Sleeve Length",
+          "v": "Three-Quarter Sleeves"
+        },
+        {
+          "k": "Sleeve Styling",
+          "v": "Regular"
+        },
+        {
+          "k": "Pattern",
+          "v": "Printed"
+        },
+        {
+          "k": "Ornamentation",
+          "v": "Not Applicable"
+        },
+        {
+          "k": "Net Quantity (N)",
+          "v": "Single"
+        },
+        {
+          "k": "Occasion",
+          "v": "Daily"
+        },
+        {
+          "k": "Generic Name",
+          "v": "Kurti With Bottomwear"
+        },
+        {
+          "k": "Country of Origin",
+          "v": "India"
+        }
+      ],
+      "desc": "Stylish green floral printed kurta set with white pants in soft khadi cotton. A-line knee-length kurta with paan neck and three-quarter sleeves. Stitched, comfortable and perfect for daily wear.",
+      "specs": [
+        {
+          "k": "Bottom Type",
+          "v": "Pants"
+        },
+        {
+          "k": "Fit/ Shape",
+          "v": "A-line"
+        },
+        {
+          "k": "Print or Pattern Type",
+          "v": "Floral"
+        },
+        {
+          "k": "Kurta Fabric",
+          "v": "Khadi Cotton"
+        }
+      ]
     }
   ]
 }
