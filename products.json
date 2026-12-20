@@ -211,12 +211,133 @@
     },
     {
       "id": "shirt",
-      "mono": "MS",
+      "mono": "MT",
       "cat": "Fashion",
-      "name": "Men's Slim Fit Casual Shirt",
-      "price": 449,
-      "mrp": 999,
-      "soldOut": false
+      "name": "MENS TRENDY TEES",
+      "price": 299,
+      "mrp": 699,
+      "soldOut": false,
+      "imgs": [
+        "photos/mxvcpq8pjtob.jpg",
+        "photos/mxvcps0iu33f.jpg",
+        "photos/mxvcptjd96gv.jpg"
+      ],
+      "img": "photos/mxvcpq8pjtob.jpg",
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "more": [
+        {
+          "k": "Neck",
+          "v": "Round"
+        },
+        {
+          "k": "Sleeve Length",
+          "v": "Short Sleeves"
+        },
+        {
+          "k": "Sleeve Styling",
+          "v": "Regular"
+        },
+        {
+          "k": "Pattern",
+          "v": "Printed"
+        },
+        {
+          "k": "Print Or Pattern Type",
+          "v": "Back Print"
+        },
+        {
+          "k": "Net Quantity (N)",
+          "v": "1"
+        },
+        {
+          "k": "Number of Pockets",
+          "v": "No Pocket"
+        },
+        {
+          "k": "Occasion",
+          "v": "Casual"
+        },
+        {
+          "k": "Hemline",
+          "v": "Straight"
+        },
+        {
+          "k": "Character",
+          "v": "Anime"
+        },
+        {
+          "k": "Generic Name",
+          "v": "Tshirts"
+        },
+        {
+          "k": "Country of Origin",
+          "v": "India"
+        }
+      ],
+      "sizeChart": {
+        "unit": "inch",
+        "cols": [
+          "Chest size",
+          "Shoulder size",
+          "Length size"
+        ],
+        "rows": {
+          "S": [
+            36,
+            17,
+            27
+          ],
+          "M": [
+            38,
+            17.5,
+            28
+          ],
+          "L": [
+            40,
+            18,
+            29
+          ],
+          "XL": [
+            42,
+            18.5,
+            30
+          ],
+          "XXL": [
+            44,
+            19,
+            31
+          ]
+        }
+      },
+      "desc": "Black cotton round neck T-shirt with anime back print for casual wear",
+      "specs": [
+        {
+          "k": "Fabric",
+          "v": "Cotton"
+        },
+        {
+          "k": "Color",
+          "v": "Black"
+        },
+        {
+          "k": "Fit/Shape",
+          "v": "Regular"
+        },
+        {
+          "k": "Length",
+          "v": "Regular"
+        },
+        {
+          "k": "Net Quantity",
+          "v": "1"
+        }
+      ]
     },
     {
       "id": "kurti",
