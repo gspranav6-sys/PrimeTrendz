@@ -129,15 +129,6 @@
       ]
     },
     {
-      "id": "cook",
-      "mono": "NC",
-      "cat": "Home & Kitchen",
-      "name": "Non-stick Cookware Set, 3 pcs",
-      "price": 899,
-      "mrp": 1799,
-      "soldOut": false
-    },
-    {
       "id": "shirt",
       "mono": "MS",
       "cat": "Fashion",
