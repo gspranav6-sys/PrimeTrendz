@@ -143,19 +143,23 @@
       },
       "specs": [
         {
-          "k": "\"Pattern",
-          "v": "Solid\""
+          "k": "Color",
+          "v": "White"
         },
         {
-          "k": "\"Sleeve Length Long Sleeves",
-          "v": "SurfaceStyling\""
+          "k": "Fabric",
+          "v": "Fleece"
         },
         {
-          "k": "\"Cut Out",
-          "v": "Net Quantity (N)\""
+          "k": "Type",
+          "v": "Zippers"
+        },
+        {
+          "k": "Length",
+          "v": "Crop"
         }
       ],
-      "desc": "Pretty Ravishing Women Winter Were Hoodi\nName: Pretty Ravishing Women Winter Were Hoodi\nFabric: Fleece\nSleeve Length: Long Sleeves\nPattern: Solid\nNet Quantity (N): 1\nSizes:\nXS (Bust Size: 34 in, Length Size: 18 in, Waist Size: 26 in, Hip Size: 36 in, Shoulder Size: 14 in) \nS (Bust Size: 36 in, Length Size: 19 in, Waist Size: 28 in, Hip Size: 38 in, Shoulder Size: 15 in) \nM (Bust Size: 38 in, Length Size: 20 in, Waist Size: 30 in, Hip Size: 40 in, Shoulder Size: 16 in) \nL (Bust Size: 40 in, Length Size: 21 in, Waist Size: 32 in, Hip Size: 42 in, Shoulder Size: 17 in) \n\nWinter women jacket\nCountry of Origin: India",
+      "desc": "Women's white crop zipper hoodie in soft fleece fabric. Hooded neck with kangaroo pockets, long regular sleeves and a stylish cut-out detail. Warm, comfortable and perfect for winter casual wear.",
       "colors": [
         {
           "n": "Pink",
@@ -172,6 +176,48 @@
             "photos/mxv94fmnpzsh.jpg",
             "photos/mxv94guhfzc7.jpg"
           ]
+        }
+      ],
+      "more": [
+        {
+          "k": "Neck/ Collar",
+          "v": "Hood"
+        },
+        {
+          "k": "Sleeve Styling",
+          "v": "Regular Sleeves"
+        },
+        {
+          "k": "Print or Pattern Type",
+          "v": "Solid"
+        },
+        {
+          "k": "Pocket Style",
+          "v": "Kangaroo Pockets"
+        },
+        {
+          "k": "Sleeve Length",
+          "v": "Long Sleeves"
+        },
+        {
+          "k": "Pattern",
+          "v": "Solid"
+        },
+        {
+          "k": "Surface Styling",
+          "v": "Cut Out"
+        },
+        {
+          "k": "Net Quantity (N)",
+          "v": "1"
+        },
+        {
+          "k": "Generic Name",
+          "v": "Sweatshirts"
+        },
+        {
+          "k": "Country of Origin",
+          "v": "India"
         }
       ]
     },
