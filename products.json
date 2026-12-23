@@ -1,6 +1,83 @@
 {
   "products": [
     {
+      "id": "couple-love-knot-bracele-my019c8n",
+      "mono": "CL",
+      "cat": "Jewellery",
+      "name": "Couple Love Knot Bracelets Set (Gold & Silver Plated) | Matching Couple Bangle",
+      "price": 259,
+      "mrp": 349,
+      "soldOut": false,
+      "imgs": [
+        "photos/my018vlha4r4.jpg",
+        "photos/my0197d8ok0s.jpg",
+        "photos/my0199fgane1.jpg",
+        "photos/my019b3ll934.jpg"
+      ],
+      "img": "photos/my018vlha4r4.jpg",
+      "more": [
+        {
+          "k": "Product Type",
+          "v": "Couple Bracelets"
+        },
+        {
+          "k": "Design",
+          "v": "Love Knot"
+        },
+        {
+          "k": "Color",
+          "v": "Gold, Silver"
+        },
+        {
+          "k": "Plating",
+          "v": "Gold Plated, Silver Plated"
+        },
+        {
+          "k": "Pack Of",
+          "v": "Set of 2"
+        },
+        {
+          "k": "Suitable For",
+          "v": "Men & Women"
+        },
+        {
+          "k": "Occasion",
+          "v": "Gifting, Daily Wear"
+        },
+        {
+          "k": "Generic Name",
+          "v": "Bracelet"
+        },
+        {
+          "k": "Country of Origin",
+          "v": "India"
+        }
+      ],
+      "desc": "Matching couple bracelets set with a love knot design, one in gold plating and one in silver plating. A simple and stylish gift for couples, perfect for daily wear.",
+      "specs": [
+        {
+          "k": "Type",
+          "v": "Bracelet / Bangle"
+        },
+        {
+          "k": "Set Type",
+          "v": "Couple Set"
+        },
+        {
+          "k": "Style",
+          "v": "Love Knot"
+        },
+        {
+          "k": "Plating",
+          "v": "Gold & Silver"
+        },
+        {
+          "k": "Ideal For",
+          "v": "Couples"
+        }
+      ]
+    },
+    {
       "id": "vacuum-storage-bags-pack-mxyaxnl9",
       "mono": "VS",
       "cat": "Home Organizers",
