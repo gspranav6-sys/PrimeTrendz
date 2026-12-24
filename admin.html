@@ -939,5 +939,17 @@ window.addEventListener('unhandledrejection', function (e) {
   if (repo && token) connect();
 })();
 </script>
+  <script>
+/* Visitor counter (GoatCounter). Put your GoatCounter site name between the quotes, e.g. 'primetrendz'. Empty = off. */
+(function () {
+  var GC_SITE = 'primetrendz';
+  if (!/^[a-z0-9-]{2,40}$/.test(GC_SITE)) return;
+  try { if (localStorage.getItem('pt-token')) return; } catch (e) {}
+  var sc = document.createElement('script');
+  sc.async = true; sc.src = 'https://gc.zgo.at/count.js';
+  sc.setAttribute('data-goatcounter', 'https://' + GC_SITE + '.goatcounter.com/count');
+  document.head.appendChild(sc);
+})();
+  </script>
 </body>
 </html>
